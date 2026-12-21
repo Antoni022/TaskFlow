@@ -1,10 +1,21 @@
- 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #edf0f7;
     display: flex;
     color: #20233c;
+}
+ 
+.menu {
+    background-color: #24263e;
+    color: white;
+    width: 220px;
+    padding: 20px;
+    min-height: 100vh;
+}
+ 
+.menu p {
+    padding: 15px;
 }
  
 .inicio {
@@ -119,6 +130,12 @@ button {
  
 .derecha {
     width: 25%;
+}
+ 
+.progreso {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
 }
  
 .circulo {
