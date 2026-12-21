@@ -1,0 +1,151 @@
+ 
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #edf0f7;
+    display: flex;
+    color: #20233c;
+}
+ 
+.inicio {
+    background-color: #5844df;
+    border-radius: 10px;
+}
+ 
+.cohete {
+    margin-top: 180px;
+    text-align: center;
+}
+ 
+.cohete h1 {
+    font-size: 80px;
+}
+ 
+.principal {
+    width: 100%;
+}
+ 
+.cabecera {
+    background-color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+.cabecera input {
+    width: 45%;
+    background-color: #edf0f7;
+}
+ 
+input {
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+ 
+.contenido {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+ 
+.centro {
+    width: 75%;
+}
+ 
+.bienvenida {
+    background-color: #d7ceff;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+ 
+.bienvenida h1 {
+    font-size: 35px;
+    margin: 0;
+}
+ 
+.nueva {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+ 
+.nueva input {
+    width: 40%;
+}
+ 
+button {
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+ 
+.anadir {
+    background-color: #5844df;
+    color: white;
+}
+ 
+.tablero {
+    display: flex;
+    gap: 10px;
+}
+ 
+.columna {
+    background-color: #dce5f5;
+    width: 33%;
+    padding: 10px;
+    border-radius: 12px;
+    min-height: 450px;
+}
+ 
+.columna h2 {
+    font-size: 18px;
+}
+ 
+.tarea {
+    background-color: white;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+}
+ 
+.tarea p {
+    font-size: 14px;
+}
+ 
+.derecha {
+    width: 25%;
+}
+ 
+.circulo {
+    border: 12px solid #dce5f5;
+    border-top-color: #00866b;
+    border-right-color: #00866b;
+    border-radius: 50%;
+    width: 110px;
+    height: 110px;
+    margin: 25px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    font-weight: bold;
+}
+ 
+.mensaje {
+    background-color: #d7ceff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+ 
+.mensaje h1 {
+    font-size: 50px;
+}
+ 
+ 
